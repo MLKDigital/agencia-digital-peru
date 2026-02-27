@@ -1,0 +1,7 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/gamarra", "destination": "/gamarra.html" },
+    { "source": "/lima-norte", "destination": "/lima-norte.html" }
+  ]
+}
